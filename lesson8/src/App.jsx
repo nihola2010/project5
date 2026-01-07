@@ -6,7 +6,8 @@ function App() {
   return (
     <>
       <Register/>
-      <div>ddddddddddd</div>
+      {/* <div>ddddddddddd</div> */}
+      <h1>nnnnnnnnn</h1>
     </>
   )
 }
